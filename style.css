@@ -1,0 +1,133 @@
+/* Background */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #d2a6ff, #8bc6ff);
+    background-attachment: fixed;
+    padding: 20px;
+}
+
+/* NAVBAR */
+.navbar {
+    background: rgba(255,255,255,0.25);
+    backdrop-filter: blur(10px);
+    padding: 14px 0;
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.nav-item {
+    margin: 0 25px;
+    font-size: 18px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-item:hover {
+    color: #000;
+    transform: scale(1.12);
+}
+
+header h1 {
+    text-align: center;
+    color: white;
+    text-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+}
+
+.sub-head {
+    text-align: center;
+    color: #f7f7f7;
+    opacity: 0.9;
+}
+
+/* Homepage card */
+.home-card {
+    background: rgba(255,255,255,0.18);
+    padding: 40px;
+    max-width: 400px;
+    height: 450px;
+    margin: 40px auto;
+    border-radius: 25px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    color: #fff;
+    text-align: center;
+}
+.intro-text{
+  margin-bottom: 50px;
+  font-size: 18px;
+  line-height:1.6;
+  text-align: center;
+}
+
+/* Curved buttons */
+.round-btn {
+    padding: 14px 30px;
+    border-radius: 40px;
+    font-size: 18px;
+    
+}
+
+/* Standard button settings */
+.btn {
+    background: #ffffffdd;
+    color: #333;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+    
+}
+
+.btn:hover {
+    background: #fff;
+    transform: scale(1.07);
+}
+
+.btn-row {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* Resume & Bio-data card style */
+.resume-card, .biodata-card {
+    background: rgba(255,255,255,0.22);
+    padding: 35px;
+    max-width: 750px;
+    margin: 40px auto;
+    border-radius: 25px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 6px 25px rgba(0,0,0,0.18);
+    color: #fff;
+}
+.skill-card{
+  background: rgba(255,255,255,0.22);
+    padding: 30px;
+    max-width: 750px;
+    margin: 25px auto;
+    border-radius: 25px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 6px 25px rgba(0,0,0,0.18);
+    color: #fff;
+}
+/* Sections */
+h2 {
+    color: #fff;
+    margin-top: 25px;
+    border-left: 5px solid #fff;
+    padding-left: 10px;
+}
+
+ul {
+    margin-left: 15px;
+}
+
+footer {
+    text-align: center;
+    color: white;
+    margin-top: 40px;
+    opacity: 0.9;
+}
